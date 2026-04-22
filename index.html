@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Subista Kunwar — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500&family=Space+Mono&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- POPUP -->
+  <div id="popup-overlay">
+    <div id="popup">
+      <div class="popup-avatar">
+        <img src="subista.png" alt="Subista Kunwar"/>
+      </div>
+      <p class="popup-hi">✨ Welcome ✨</p>
+      <h1 class="popup-name">Subista<br/>Kunwar</h1>
+      <p class="popup-title">CS Student · Graphic Designer · Content Creator</p>
+      <button id="popup-btn" onclick="closePopup()">Enter Portfolio →</button>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <span class="logo">SK.</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="clock-widget">
+        <div class="clock-block">
+          <span class="clock-label">🇳🇵 NPT</span>
+          <span class="clock-time" id="clock-nepal">00:00:00</span>
+        </div>
+        <div class="clock-divider"></div>
+        <div class="clock-block">
+          <span class="clock-label" id="clock-user-label">🌍 YOU</span>
+          <span class="clock-time" id="clock-user">00:00:00</span>
+        </div>
+      </div>
+      <span id="theme-badge">☀️ Day Mode</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-lily">
+      <img src="lily.png" alt="lily" class="lily-hero-img lily-1"/>
+      <img src="lily.png" alt="lily" class="lily-hero-img lily-2"/>
+    </div>
+    <div class="hero-left">
+      <h1>Hi, I'm<br/><span>Subista</span><br/>Kunwar 🌸</h1>
+      <p class="hero-subtitle">CS Student · Graphic Designer · Content Creator</p>
+      <div class="hero-buttons">
+        <a href="#resume" class="btn btn-fill">View Resume</a>
+        <a href="#contact" class="btn btn-outline">Say Hello 💌</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-pixel-wrap">
+        <div class="hero-pixel-bg"></div>
+        <img class="hero-pixel-img" src="subista.png" alt="Subista Kunwar pixel art"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt">
+    <p class="label">Who I Am</p>
+    <h2>About Me</h2>
+    <div class="about-slogan-grid">
+      <div class="about-quote-block">
+        <p class="about-quote-text">
+          Hi, I'm <strong>Subista Kunwar</strong>, a Computer Science student at <strong>King's College</strong> with a strong interest in graphic design and creativity. I enjoy bringing ideas to life through visuals and love exploring new styles that reflect my personality.<br/><br/>
+          I have a deep interest in <strong>vlogging</strong>, and content creation is something I truly want to pursue in the future. I enjoy capturing little moments and turning them into something meaningful and creative.<br/><br/>
+          I also love <strong>lily flowers 🌸</strong>, as they represent simplicity and elegance — something I try to reflect in my work and life. I'm always learning, growing, and working towards becoming a better version of myself.
+        </p>
+      </div>
+      <div class="about-facts">
+        <div class="about-fact-card">
+          <div class="fact-icon">🎓</div>
+          <div class="fact-body">
+            <h4>Computer Science</h4>
+            <p>Studying at King's College — blending tech skills with creative thinking every day.</p>
+          </div>
+        </div>
+        <div class="about-fact-card">
+          <div class="fact-icon">🎨</div>
+          <div class="fact-body">
+            <h4>Graphic Design</h4>
+            <p>Crafting visuals that communicate, inspire, and leave a lasting impression.</p>
+          </div>
+        </div>
+        <div class="about-fact-card">
+          <div class="fact-icon">🎬</div>
+          <div class="fact-body">
+            <h4>Content Creation</h4>
+            <p>Capturing little moments and turning them into something meaningful and creative through vlogging.</p>
+          </div>
+        </div>
+        <div class="about-fact-card">
+          <div class="fact-icon">🌸</div>
+          <div class="fact-body">
+            <h4>Lily Flowers</h4>
+            <p>Simplicity and elegance — values reflected in every piece of work and every step forward.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <p class="label">What I Do</p>
+    <h2>Skills &amp; Tools</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-ring-wrap">
+          <svg width="66" height="66" viewBox="0 0 66 66">
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#fde0e9" stroke-width="5"/>
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#d45c7a" stroke-width="5" stroke-dasharray="169.6" stroke-dashoffset="50.9" stroke-linecap="round"/>
+          </svg>
+          <div class="skill-ring-center">70%</div>
+        </div>
+        <span class="skill-icon">📢</span>
+        <p class="skill-name">Digital Marketing</p>
+        <p class="skill-level">Intermediate</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-ring-wrap">
+          <svg width="66" height="66" viewBox="0 0 66 66">
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#fde0e9" stroke-width="5"/>
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#d45c7a" stroke-width="5" stroke-dasharray="169.6" stroke-dashoffset="25.4" stroke-linecap="round"/>
+          </svg>
+          <div class="skill-ring-center">85%</div>
+        </div>
+        <span class="skill-icon">🖼️</span>
+        <p class="skill-name">Canva Design</p>
+        <p class="skill-level">Experienced</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-ring-wrap">
+          <svg width="66" height="66" viewBox="0 0 66 66">
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#fde0e9" stroke-width="5"/>
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#d45c7a" stroke-width="5" stroke-dasharray="169.6" stroke-dashoffset="47.5" stroke-linecap="round"/>
+          </svg>
+          <div class="skill-ring-center">72%</div>
+        </div>
+        <span class="skill-icon">💬</span>
+        <p class="skill-name">Social Media</p>
+        <p class="skill-level">Intermediate</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-ring-wrap">
+          <svg width="66" height="66" viewBox="0 0 66 66">
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#fde0e9" stroke-width="5"/>
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#d45c7a" stroke-width="5" stroke-dasharray="169.6" stroke-dashoffset="33.9" stroke-linecap="round"/>
+          </svg>
+          <div class="skill-ring-center">80%</div>
+        </div>
+        <span class="skill-icon">🎭</span>
+        <p class="skill-name">Poster Making</p>
+        <p class="skill-level">Experienced</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-ring-wrap">
+          <svg width="66" height="66" viewBox="0 0 66 66">
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#fde0e9" stroke-width="5"/>
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#d45c7a" stroke-width="5" stroke-dasharray="169.6" stroke-dashoffset="93.3" stroke-linecap="round"/>
+          </svg>
+          <div class="skill-ring-center">45%</div>
+        </div>
+        <span class="skill-icon">🖱️</span>
+        <p class="skill-name">UI / UX Basics</p>
+        <p class="skill-level">Beginner – Mid</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-ring-wrap">
+          <svg width="66" height="66" viewBox="0 0 66 66">
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#fde0e9" stroke-width="5"/>
+            <circle cx="33" cy="33" r="27" fill="none" stroke="#d45c7a" stroke-width="5" stroke-dasharray="169.6" stroke-dashoffset="59.4" stroke-linecap="round"/>
+          </svg>
+          <div class="skill-ring-center">65%</div>
+        </div>
+        <span class="skill-icon">✍️</span>
+        <p class="skill-name">Content Writing</p>
+        <p class="skill-level">Intermediate</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="alt">
+    <p class="label">Career Document</p>
+    <h2>My Resume</h2>
+    <div class="resume-box">
+      <div class="resume-header">
+        <div class="resume-header-left">
+          <p class="resume-name">Subista Kunwar 🌸</p>
+          <p class="resume-tagline">CS Student · Graphic Designer · Content Creator</p>
+          <div class="resume-contacts">
+            <span>📞 +977 9847386801</span>
+            <span>✉️ subistakunwar@gmail.com</span>
+            <span>📍 Kathmandu, Nepal</span>
+          </div>
+        </div>
+        <div class="resume-header-pills">
+          <span class="res-pill">King's College</span>
+          <span class="res-pill">Canva</span>
+          <span class="res-pill">Design</span>
+          <span class="res-pill">Vlogging</span>
+        </div>
+      </div>
+      <div class="resume-body">
+        <div class="resume-sidebar">
+          <p class="resume-sec-title">Skills</p>
+          <p class="small">Graphic Design<br/>Canva · Poster Design<br/>Social Media Management<br/>Content Writing<br/>UI/UX Basics<br/>Vlogging</p>
+          <p class="resume-sec-title">Tools</p>
+          <p class="small">Canva · Meta Ads<br/>Google Workspace<br/>Instagram · Facebook<br/>Video Editing Apps</p>
+          <p class="resume-sec-title">Languages</p>
+          <p class="small">Nepali — Native<br/>English — Proficient<br/>Hindi — Conversational</p>
+          <p class="resume-sec-title">Contact</p>
+          <p class="small">9847386801<br/>subistakunwar@gmail.com<br/>Kathmandu, Nepal</p>
+        </div>
+        <div class="resume-main">
+          <p class="resume-sec-title">Profile</p>
+          <p class="small">Computer Science student at King's College with a strong interest in graphic design and creativity. I enjoy bringing ideas to life through visuals and love exploring new styles that reflect my personality. Passionate about vlogging and content creation, always learning and growing.</p>
+          <p class="resume-sec-title">Education</p>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <p class="exp-title">Bachelor in Computer Science</p>
+              <p class="exp-sub">King's College · Kathmandu, Nepal · In Progress</p>
+              <p class="small">Blending technical skills with creative design thinking and content creation.</p>
+              <div class="tl-tags"><span class="mini-tag">Computer Science</span><span class="mini-tag">Design</span></div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <p class="exp-title">Higher Secondary Education</p>
+              <p class="exp-sub">Kathmandu, Nepal · Completed</p>
+            </div>
+          </div>
+          <p class="resume-sec-title">Experience</p>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <p class="exp-title">Freelance Graphic Designer</p>
+              <p class="exp-sub">Independent · Present</p>
+              <p class="small">Designed event posters, social media banners, and promotional graphics for individuals and small businesses using Canva.</p>
+              <div class="tl-tags"><span class="mini-tag">Poster Design</span><span class="mini-tag">Branding</span><span class="mini-tag">Canva</span></div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <p class="exp-title">Content Creator / Vlogger</p>
+              <p class="exp-sub">Independent · Ongoing</p>
+              <p class="small">Capturing meaningful moments and creating engaging visual content. Passionate about storytelling through video and social media.</p>
+              <div class="tl-tags"><span class="mini-tag">Vlogging</span><span class="mini-tag">Content Creation</span><span class="mini-tag">Social Media</span></div>
+            </div>
+          </div>
+          <p class="resume-sec-title">Interests</p>
+          <div class="tl-tags">
+            <span class="mini-tag">Graphic Design</span>
+            <span class="mini-tag">Vlogging</span>
+            <span class="mini-tag">Visual Design</span>
+            <span class="mini-tag">Social Media</span>
+            <span class="mini-tag">Photography</span>
+            <span class="mini-tag">Lily Flowers 🌸</span>
+          </div>
+        </div>
+      </div>
+      <div class="resume-footer">
+        <button class="btn btn-fill" onclick="window.print()">🖨️ Print / Save as PDF</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt">
+    <p class="label">Say Hello 💌</p>
+    <h2>Get in Touch</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Let's create something beautiful together</h3>
+        <p>Whether you need a poster, a design, or just want to connect — I'd love to hear from you!</p>
+        <div class="contact-item">
+          <p class="contact-label">📞 Phone / Viber / WhatsApp</p>
+          <p class="contact-value">+977 9847386801</p>
+        </div>
+        <div class="contact-item">
+          <p class="contact-label">✉️ Email</p>
+          <p class="contact-value">subistakunwar@gmail.com</p>
+        </div>
+        <div class="contact-item">
+          <p class="contact-label">📍 Location</p>
+          <p class="contact-value">Kathmandu, Nepal 🇳🇵</p>
+        </div>
+        <div class="contact-item">
+          <p class="contact-label">⏰ Availability</p>
+          <p class="contact-value">Open to freelance &amp; internships</p>
+        </div>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="sender-name" placeholder="e.g. Priya Sharma" required/>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="sender-email" placeholder="you@example.com" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="msg-subject" placeholder="What's it about?" required/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="msg-body" placeholder="Tell me more..." required></textarea>
+        </div>
+        <p id="form-status"></p>
+        <button type="submit" class="btn btn-fill full">Send Message 💌</button>
+        <p class="form-note">Messages go directly to subistakunwar@gmail.com</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-name">Subista Kunwar 🌸</p>
+    <p>Designed with love in Kathmandu, Nepal</p>
+    <p class="footer-copy">© 2025 Subista Kunwar. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
